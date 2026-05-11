@@ -1,0 +1,31 @@
+# Maven build output
+target/
+*.jar
+*.war
+*.class
+
+# Node
+node_modules/
+noqueue-ui/.dev-dist/
+noqueue-ui/dist/
+noqueue-ui/serve.cjs
+noqueue-ui/test-dev.mjs
+
+# Logs
+logs/
+*.log
+nohup.out
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Docker volumes (not tracked)
+postgres_data/
+
+# Environment secrets
+.env
+.env.local
+.env.production

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "noqueue-ui",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["dev.mjs"],
+      "port": 3000
+    }
+  ]
+}
